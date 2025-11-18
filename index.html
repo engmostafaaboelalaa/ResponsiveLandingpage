@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./output.css">
+    <link rel="stylesheet" href="./input.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- creating Nav Bar -->
+    <nav class="relative container mx-auto p-6">
+        <!-- flex container -->
+        <div class="flex items-center justify-between">
+            <!-- Logo -->
+            <div class="pt-2">
+                <img src="./img/logo.svg" alt="Logo">
+            </div>
+            <!-- Menu Items -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#" class="hover:text-darkGrayishBlue">Pricing</a>
+                <a href="#" class="hover:text-darkGrayishBlue">Products</a>
+                <a href="#" class="hover:text-darkGrayishBlue">About Us</a>
+                <a href="#" class="hover:text-darkGrayishBlue">Careers</a>
+                <a href="#" class="hover:text-darkGrayishBlue">Community</a>
+            </div>
+            <!-- Button -->
+            <a href="#" class="py-2 px-6 bg-brightRed text-white rounded-full basline hover:bg-brightRedLight hidden md:block"> Get Started</a>
+            <button id="menu-btn" type="button" class="block hamburger md:hidden focus:outline-none">
+                <span class="hamburger-top "></span>
+                <span class="hamburger-middle "></span>
+                <span class="hamburger-bottom "></span>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden">
+            <div id="menu" class="absolute flex-col items-center hidden self-end  py-8 mt-10 space-y-6 font-bold bg-white sm:auto sm-self-center top-0 left-6 right-6 drop-shadow-md">
+                <a href="#">Pricing</a>
+                <a href="#">Product</a>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Community</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="hero">
+        <!-- Flex Container -->
+        <div class="container mx-auto flex flex-col-reverse  items-center p-6 mt-6 space-y-0  md:space-y-0 md:flex-row">
+            <!-- This Is The Left Section -->
+            <div class="flex flex-col mb-32 space-y-12 md:w-1/2">
+                <h1 class="max-w-md text-4xl font-bold  text-center md:text-5xl md:text-left">Bring Every One Together To Build Better Product</h1>
+                <p class="max-w-sm text-center text-darkGrayishBlue md:text-left">
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit voluptatum aliquam deserunt debitis, in recusandae itaque tempora animi similique facilis, distinctio expedita, illum mollitia exercitationem tempore? Repellat cumque rem vero?
+                </p>
+                <div class="flex justify-center justify-start">
+                    <a href="#" class="py-2 px-6 bg-brightRed text-white rounded-full basline hover:bg-brightRedLight"> Get Started</a>
+                </div>
+            </div>
+            <!-- Right Section -->
+            <div class="md:w-1/2">
+                <img src="./img/illustration-intro.svg" alt="Illustration Intro">
+            </div>
+            <div></div>
+        </div>
+    </section>
+    <!-- This Section For the Wghat Is Diffrent Section -->
+    <section id="diffrences">
+        <!-- Flex Container -->
+        <div class="container flex flex-col space-y-6 md:flex-row md:space-y-0 mx-auto">
+            <!-- Whats Diffrent -->
+            <div class="flex flex-col space-y-12 md:w-1/2">
+                <h2 class="max-w-md text-4xl font-bold text-center md:text-left">
+                    Whatis The About Mange?
+                </h2>
+                <p class="max-w-sm text-center text-darkGrayishBlue md:text-left">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi, repellendus illo vitae quia praes entium natus corporis alias tempora hic, culpa cupiditate beatae maiores ipsam distinctio nihil dolorem. Inventore, voluptatem quae!
+                </p>
+            </div>
+            <!-- Numbered List -->
+            <div class="flex flex-col space-y-8 md:w-1/2">
+                <!-- List Item1 -->
+                <div class="flex flex-col space-y-3 md:space-y-0 md:space-x-6 md:flex-row">
+                    <!-- Heading -->
+                    <div class="rounded-l-full bg-brightRedSupLight md:bg-transparent">
+                        <div class="flex items-center space-x-2">
+                            <div class="px-4 py-2 text-white rounded-full md:py-1 bg-brightRed">
+                                01
+                            </div>
+                            <h4 class="text-xl font-bold md:mb-4 md:hidden">Track Company Wide Progres</h4>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="hidden mb-4 text-lg font-bold md:block">Track Company Wide Progres</h4>
+                        <p class="text-darkGrayishBlue text-lg">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum omnis in nam. Ullam suscipit nostrum explicabo incidunt natus maiores cum debitis quis consequatur nobis, beatae voluptas, eius minus a sint!</p>
+                    </div>
+                </div>
+                <!-- List Item2 -->
+                <div class="flex flex-col space-y-3 md:space-y-0 md:space-x-6 md:flex-row">
+                    <!-- Heading -->
+                    <div class="rounded-l-full bg-brightRedSupLight md:bg-transparent">
+                        <div class="flex items-center space-x-2">
+                            <div class="px-4 py-2 text-white rounded-full md:py-1 bg-brightRed">
+                                02
+                            </div>
+                            <h4 class="text-xl font-bold md:mb-4 md:hidden">Advanced Built In Reports</h4>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="hidden mb-4 text-lg font-bold md:block">Advanced Built In Reports</h4>
+                        <p class="text-darkGrayishBlue text-lg">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum omnis in nam. Ullam suscipit nostrum explicabo incidunt natus maiores cum debitis quis consequatur nobis, beatae voluptas, eius minus a sint!</p>
+                    </div>
+                </div>
+                <!-- List Item3 -->
+                <div class="flex flex-col space-y-3 md:space-y-0 md:space-x-6 md:flex-row">
+                    <!-- Heading -->
+                    <div class="rounded-l-full bg-brightRedSupLight md:bg-transparent">
+                        <div class="flex items-center space-x-2">
+                            <div class="px-4 py-2 text-white rounded-full md:py-1 bg-brightRed">
+                                03
+                            </div>
+                            <h4 class="text-xl font-bold md:mb-4 md:hidden">Every Thing That You Nedd In One Place</h4>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="hidden mb-4 text-lg font-bold md:block">Every Thing That You Nedd In One Place</h4>
+                        <p class="text-darkGrayishBlue text-lg">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsum omnis in nam. Ullam suscipit nostrum explicabo incidunt natus maiores cum debitis quis consequatur nobis, beatae voluptas, eius minus a sint!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="testmonials">
+        <!-- This Section isthe container flex section -->
+
+        <div class="max-w-6xl px-5 mx-auto mt-32 text-center space-y-24 mb-5">
+            <!-- Heading -->
+            <h2 class="text-4xl font-bold text-center">
+                What Is Diffrent About Manage?
+            </h2>
+            <!-- testmonial Container -->
+            <div class="flex flex-col items-center space-y-12 md:space-y-0 md:flex-row md:space-x-6">
+                <!-- TestMonila 1 -->
+                <div class="flex flex-col items-center p-6 space-y-6 rounded-lg  bg-veryLightGray md:w-1/3">
+                    <img src="./img/avatar-anisha.png" alt="Anisha Logo" class="w-16 -mt-14">
+                    <h4 class="text-lg font-bold">Anisha Li</h4>
+                    <p class="text-sm text-darkGrayishBlue">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, doloremque reiciendis! Ad hic a, officia illum sunt earum facere, nulla atque impedit maiores voluptates! Voluptatibus possimus sed quae voluptatem facere labore, ipsa delectus quidem magnam,
+                        repellat debitis tempore culpa maiores!
+                    </p>
+                </div>
+                <!-- TestMonila 2 -->
+                <div class="flex flex-col items-center p-6 space-y-6 rounded-lg  bg-veryLightGray md:w-1/3">
+                    <img src="./img/avatar-ali.png" alt="Anisha Logo" class="w-16 -mt-14">
+                    <h4 class="text-lg font-bold">Ali Bravo</h4>
+                    <p class="text-sm text-darkGrayishBlue">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, doloremque reiciendis! Ad hic a, officia illum sunt earum facere, nulla atque impedit maiores voluptates! Voluptatibus possimus sed quae voluptatem facere labore, ipsa delectus quidem magnam,
+                        repellat debitis tempore culpa maiores!
+                    </p>
+                </div>
+                <!-- TestMonila 3 -->
+                <div class="flex flex-col items-center p-6 space-y-6 rounded-lg  bg-veryLightGray md:w-1/3">
+                    <img src="./img/avatar-richard.png" alt="Anisha Logo" class="w-16 -mt-14">
+                    <h4 class="text-lg font-bold">Richard Watts</h4>
+                    <p class="text-sm text-darkGrayishBlue">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, doloremque reiciendis! Ad hic a, officia illum sunt earum facere, nulla atque impedit maiores voluptates! Voluptatibus possimus sed quae voluptatem facere labore, ipsa delectus quidem magnam,
+                        repellat debitis tempore culpa maiores!
+                    </p>
+                </div>
+            </div>
+            <div class="my-16">
+                <!-- Button -->
+                <a href="#" class="py-2 px-6 bg-brightRed text-white rounded-full basline hover:bg-brightRedLight">Get Started</a>
+            </div>
+        </div>
+    </section>
+    <section id="cta" class="bg-brightRed">
+        <!-- fLex Container -->
+        <div class="container flex flex-col md:flex-row items-center justify-between px-6 py-24 mx-auto space-y-12 md:py-12 md:space-y-0">
+            <!-- Heading -->
+            <h2 class="text-5xl text-bold leading-tight text-center text-white md:text-4xl md:max-w-xl md:text-left">
+                Simplyify How Your TeamWorks?
+            </h2>
+            <a href="#" class="py-2 px-6 bg-white text-brightRed shadow:2xl rounded-full basline hover:bg-gray-400">Get Started</a>
+        </div>
+    </section>
+
+    <footer id="footer" class="bg-darkBlue">
+        <!-- container Section -->
+        <div class="container flex flex-col-reverse justify-between space-y-reverse px-6 py-10 mx-auto space-y-10 md:flex-row md:space-y-0 md:space-x-10">
+
+            <!-- Logos And Social Links Container -->
+            <div class="flex flex-col items-center justify-between space-y-12 md:flex-col md:space-y-0 md:items-start md:flex-none">
+                <!-- logo -->
+                <div>
+                    <img src="./img/logo-white.svg" alt="Footer lOGO" class="h-8">
+                </div>
+                <div class="mx-auto my-6 text-center text-white md:hidden">
+                    CopyRight &copy; All Rights Reserved
+                </div>
+                <!-- Social Links Container -->
+                <div class="flex justify-center space-x-4">
+                    <!--  Link 1 -->
+                    <a href="#">
+                        <img src="./img/icon-facebook.svg" alt="Face Book" class="h-8">
+                    </a>
+                    <!--  Link 2 -->
+                    <a href="#">
+                        <img src="./img/icon-youtube.svg" alt="You tube" class="h-8">
+                    </a>
+                    <!--  Link 3 -->
+                    <a href="#">
+                        <img src="./img/icon-instagram.svg" alt="Instgram" class="h-8">
+                    </a>
+                    <!--  Link 4 -->
+                    <a href="#">
+                        <img src="./img/icon-twitter.svg" alt="Face Book" class="h-8">
+                    </a>
+                </div>
+            </div>
+            <!-- List Container -->
+            <div class="flex justify-around space-x-32 md:flex-none">
+                <div class="flex flex-col space-y-3 text-white">
+                    <a href="#" class="hover:text-brightRed">Home</a>
+                    <a href="#" class="hover:text-brightRed">Pricing</a>
+                    <a href="#" class="hover:text-brightRed">Products</a>
+                    <a href="#" class="hover:text-brightRed">About Us</a>
+                </div>
+                <div class="flex flex-col space-y-3 text-white">
+                    <a href="#" class="hover:text-brightRed">Careers</a>
+                    <a href="#" class="hover:text-brightRed">Community</a>
+                    <a href="#" class="hover:text-brightRed">Privacy Policy</a>
+                </div>
+            </div>
+            <!-- Input Container -->
+            <div class="flex-flex-col justify-between space-y-12 md:flex-none">
+                <form>
+                    <div class="flex space-x-3">
+                        <input type="text" class="flex-1 px-4 py-2 rounded-full focus:outline-none text-lg" placeholder="Update In Your Box">
+                        <button type="button" class="px-6 py-2 text-white rounded-full bg-brightRed hover:bg-brightRedLight focus:outline-none">Go</button>
+                    </div>
+                </form>
+                <div class="hidden text-white md:block">
+                    Copyright &copy; 2025 ,All Rights Reserved
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
